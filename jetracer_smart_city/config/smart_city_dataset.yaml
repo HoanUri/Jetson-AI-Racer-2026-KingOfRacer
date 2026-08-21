@@ -1,0 +1,21 @@
+# Cấu hình Tập dữ liệu YOLOv8 cho Bài thi Smart City 2026
+
+# Đường dẫn tuyệt đối tới thư mục dataset vừa tạo
+path: dataset/smart_city
+
+train: images/train  # Thư mục ảnh huấn luyện
+val: images/val      # Thư mục ảnh kiểm thử validation
+
+# Số lượng class nhận diện (8 classes chuẩn cuộc thi)
+nc: 8
+
+# Danh sách tên 8 class chuẩn theo đề thi Smart City
+names:
+  0: sign_straight      # Biển hiệu lệnh đi thẳng
+  1: sign_turn_left     # Biển hiệu lệnh rẽ trái
+  2: sign_turn_right    # Biển hiệu lệnh rẽ phải
+  3: traffic_light_green # Đèn giao thông xanh
+  4: traffic_light_red  # Đèn giao thông đỏ
+  5: stop_line          # Vạch dừng xe
+  6: end_zone           # Vạch/Vùng về đích
+  7: sign_one_way       # Biển đường một chiều
